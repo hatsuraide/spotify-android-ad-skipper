@@ -1,0 +1,22 @@
+# never publish binaries or signing material
+*.apk
+*.apks
+*.xapk
+*.jar
+!module/gradle/wrapper/gradle-wrapper.jar
+*.keystore
+*.jks
+*.idsig
+
+# build output
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+
+# scratch
+*.log
+*.png
+otp.txt
+mailtm.json
