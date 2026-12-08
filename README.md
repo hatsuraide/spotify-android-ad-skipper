@@ -138,9 +138,9 @@ Read [`docs/FINDINGS.md`](docs/FINDINGS.md) if you want the long version. Short 
 
 ## Mirroring
 
-Primary: GitHub. A GitLab pull mirror can be created from
-**GitLab → New project → Import project → Repository by URL** with this repository's HTTPS
-URL, or via API:
+Primary: GitHub — <https://github.com/hatsuraide/very-very-very-lazy-implementation>.
+
+GitLab pull mirror (needs a GitLab token with `api` scope, run once):
 
 ```bash
 curl --request POST --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
