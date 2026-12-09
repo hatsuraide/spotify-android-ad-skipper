@@ -140,6 +140,8 @@ Read [`docs/FINDINGS.md`](docs/FINDINGS.md) if you want the long version. Short 
 
 Primary: GitHub — <https://github.com/hatsuraide/very-very-very-lazy-implementation>.
 
+Mirror: GitLab (git.hatsura.dev) — <https://git.hatsura.dev/hatsuraide/very-very-very-lazy-implementation>, pull-mirrored from the GitHub repository.
+
 GitLab pull mirror (needs a GitLab token with `api` scope, run once):
 
 ```bash
