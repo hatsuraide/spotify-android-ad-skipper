@@ -138,17 +138,17 @@ Read [`docs/FINDINGS.md`](docs/FINDINGS.md) if you want the long version. Short 
 
 ## Mirroring
 
-Primary: GitHub — <https://github.com/hatsuraide/very-very-very-lazy-implementation>.
+Primary: GitHub — <https://github.com/hatsuraide/spotify-android-ad-skipper>.
 
-Mirror: GitLab (git.hatsura.dev) — <https://git.hatsura.dev/hatsuraide/very-very-very-lazy-implementation>, pull-mirrored from the GitHub repository.
+Mirror: GitLab (git.hatsura.dev) — <https://git.hatsura.dev/hatsuraide/spotify-android-ad-skipper>, pull-mirrored from the GitHub repository.
 
 GitLab pull mirror (needs a GitLab token with `api` scope, run once):
 
 ```bash
 curl --request POST --header "PRIVATE-TOKEN: $GITLAB_TOKEN" \
   "https://gitlab.com/api/v4/projects" \
-  --data "name=very-very-very-lazy-implementation" \
-  --data "import_url=https://github.com/<owner>/very-very-very-lazy-implementation.git" \
+  --data "name=spotify-android-ad-skipper" \
+  --data "import_url=https://github.com/<owner>/spotify-android-ad-skipper.git" \
   --data "mirror=true" --data "mirror_trigger_builds=false"
 ```
 
